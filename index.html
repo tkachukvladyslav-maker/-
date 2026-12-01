@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практична робота — Мої пріоритети</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5fa;
+    color: #263247;
+    line-height: 1.6;
+}
+
+header {
+    background: #243b60;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d2dced;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #0000000c;
+}
+
+h2 {
+    color: #24446b;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+h3 {
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+ul, ol {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+li {
+    margin: 6px 0;
+}
+
+.main-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.main-list li {
+    background: #edf3fb;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.highlight {
+    background: #e8f0ff;
+    border-left: 4px solid #3978d4;
+    padding: 15px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.quadrant {
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 190px;
+}
+
+.quadrant ul {
+    margin-top: 12px;
+}
+
+.red {
+    background: #ffe5e5;
+    border: 1px solid #ffbcbc;
+}
+
+.green {
+    background: #e1f6e9;
+    border: 1px solid #a9dfba;
+}
+
+.yellow {
+    background: #fff4d8;
+    border: 1px solid #f0d58c;
+}
+
+.gray {
+    background: #edf0f4;
+    border: 1px solid #d4d9e1;
+}
+
+.red h3 { color: #bd3838; }
+.green h3 { color: #24834a; }
+.yellow h3 { color: #a77813; }
+.gray h3 { color: #626d7c; }
+
+.note {
+    color: #68778b;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.frog {
+    background: #e9f5ed;
+    border-left: 5px solid #3b9b60;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.frog ol {
+    margin-top: 10px;
+}
+
+button {
+    background: #326ec0;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 5px;
+}
+
+button:hover {
+    background: #245698;
+}
+
+footer {
+    background: #243b60;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+@media(max-width: 650px) {
+    .matrix, .main-list {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .section {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+
+    button {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Мої пріоритети та планування часу</h1>
+    <p>Практична робота з інформатики</p>
+</header>
+
+<div class="container">
+
+<!-- ЗАВДАННЯ 1 -->
+
+<section class="section">
+    <h2>1. Визначення пріоритетів мого проєкту</h2>
+
+    <p><b>Мій проєкт:</b> навчальний сайт з програмування та робототехніки Arduino.</p>
+
+    <h3>Функції, які я планую додати:</h3>
+
+    <ul class="main-list">
+        <li>1. Головне меню сайту</li>
+        <li>2. Реєстрація та вхід</li>
+        <li>3. Навчальні уроки з Arduino</li>
+        <li>4. Тести для перевірки знань</li>
+        <li>5. Практичні завдання</li>
+        <li>6. Симулятор Arduino</li>
+        <li>7. Профіль користувача</li>
+        <li>8. Гарний дизайн та анімації</li>
+    </ul>
+
+    <div class="highlight">
+        <h3>Основні функції за принципом Парето (20/80)</h3>
+        <ul>
+            <li>Навчальні уроки</li>
+            <li>Практичні завдання</li>
+            <li>Тести</li>
+            <li>Симулятор Arduino</li>
+        </ul>
+    </div>
+
+    <h3 style="margin-top:20px;">Мої висновки</h3>
+    <p>
+        Найважливіше в моєму проєкті — навчальні матеріали,
+        тести та симулятор, тому що вони допомагають
+        користувачам вивчати програмування на практиці.
+    </p>
+    <p>
+        Пізніше можна додати реєстрацію, профілі,
+        анімації та інші прикраси.
+    </p>
+    <p>
+        Це допоможе швидше створити основну частину сайту
+        та не витрачати час на другорядні функції.
+    </p>
+</section>
+
+
+<!-- ЗАВДАННЯ 2 -->
+
+<section class="section">
+    <h2>2. Мій день у 4 квадратах</h2>
+
+    <h3>Мої справи на день:</h3>
+
+    <ol>
+        <li>Зробити домашнє завдання з інформатики.</li>
+        <li>Підготуватися до контрольної.</li>
+        <li>Виконати домашнє завдання з математики.</li>
+        <li>Допомогти батькам вдома.</li>
+        <li>Попрацювати над власним проєктом.</li>
+        <li>Прибрати у своїй кімнаті.</li>
+        <li>Перевірити соціальні мережі.</li>
+        <li>Пограти в комп'ютерні ігри.</li>
+        <li>Погуляти з друзями.</li>
+        <li>Подивитися відео в YouTube.</li>
+        <li>Почитати щось цікаве.</li>
+        <li>Скласти план на завтра.</li>
+    </ol>
+
+    <h3 style="margin-top:20px;">Матриця Ейзенгауера</h3>
+
+    <div class="matrix">
+
+        <div class="quadrant red">
+            <h3>🔴 Зроби негайно</h3>
+            <p>Термінові й важливі справи</p>
+            <ul>
+                <li>Домашнє з інформатики</li>
+                <li>Підготовка до контрольної</li>
+                <li>Домашнє з математики</li>
+            </ul>
+        </div>
+
+        <div class="quadrant green">
+            <h3>🟢 Заплануй</h3>
+            <p>Важливі, але нетермінові</p>
+            <ul>
+                <li>Робота над власним проєктом</li>
+                <li>Читання</li>
+                <li>План на завтра</li>
+            </ul>
+        </div>
+
+        <div class="quadrant yellow">
+            <h3>🟡 Делегуй</h3>
+            <p>Термінові, але неважливі</p>
+            <ul>
+                <li>Допомогти батькам</li>
+                <li>Прибрати кімнату</li>
+            </ul>
+        </div>
+
+        <div class="quadrant gray">
+            <h3>⚪ Видали</h3>
+            <p>Неважливі й нетермінові</p>
+            <ul>
+                <li>Перевірка соцмереж</li>
+                <li>Комп'ютерні ігри</li>
+                <li>Перегляд YouTube</li>
+                <li>Прогулянка з друзями</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="highlight">
+        <h3>Висновок</h3>
+        <p>
+            Найбільше часу можуть займати соціальні мережі,
+            ігри та перегляд відео. Вони не завжди приносять
+            користь, тому потрібно краще контролювати час,
+            який я на них витрачаю.
+        </p>
+    </div>
+</section>
+
+
+<!-- ЗАВДАННЯ 3 -->
+
+<section class="section">
+    <h2>3. Алгоритм дій за матрицею</h2>
+
+    <div class="quadrant red" style="margin-bottom:12px;">
+        <h3>1. 🔴 Зроби негайно</h3>
+        <p>Виконати домашні завдання та підготуватися до контрольної сьогодні.</p>
+    </div>
+
+    <div class="quadrant green" style="margin-bottom:12px;">
+        <h3>2. 🟢 Плануй</h3>
+        <p>Виділити час на власний проєкт, читання та планування наступного дня.</p>
+    </div>
+
+    <div class="quadrant yellow" style="margin-bottom:12px;">
+        <h3>3. 🟡 Делегуй</h3>
+        <p>Попросити допомоги з деякими домашніми справами, якщо це можливо.</p>
+    </div>
+
+    <div class="quadrant gray">
+        <h3>4. ⚪ Видали</h3>
+        <p>Менше часу проводити в соціальних мережах та за переглядом непотрібних відео.</p>
+    </div>
+</section>
+
+
+<!-- ЗАВДАННЯ 4 -->
+
+<section class="section">
+    <h2>4. Знайди свою жабу 🐸</h2>
+
+    <div class="frog">
+        <h3>Моя жаба — підготовка до контрольної роботи</h3>
+
+        <p>
+            Це завдання потребує найбільшої уваги та
+            зосередженості, але після його виконання
+            я отримаю хороший результат.
+        </p>
+
+        <ol>
+            <li><b>Що потрібно зробити?</b><br>
+                Повторити всі теми та розв'язати декілька завдань.
+            </li>
+
+            <li><b>Коли почну?</b><br>
+                Сьогодні о 17:00.
+            </li>
+
+            <li><b>Які кроки допоможуть?</b><br>
+                Відкласти телефон, підготувати підручники,
+                повторити теорію та виконати практичні завдання.
+            </li>
+
+            <li><b>Яку винагороду собі дам?</b><br>
+                Після підготовки дозволю собі пограти
+                в улюблену гру.
+            </li>
+        </ol>
+    </div>
+
+    <div class="highlight">
+        <h3>Загальний висновок</h3>
+        <p>
+            Я зрозумів, що потрібно правильно розподіляти
+            свій час і спочатку виконувати найважливіші
+            завдання. Якщо не відкладати складні справи
+            на потім, можна встигати більше та менше втомлюватися.
+        </p>
+    </div>
+</section>
+
+
+<div style="text-align:center; margin:30px 0;">
+    <button onclick="window.print()">🖨 Роздрукувати роботу</button>
+    <button onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        ↑ На початок
+    </button>
+</div>
+
+</div>
+
+<footer>
+    <p>Практична робота з інформатики</p>
+    <p>Планування часу та визначення пріоритетів</p>
+</footer>
+
+</body>
+</html>
+
